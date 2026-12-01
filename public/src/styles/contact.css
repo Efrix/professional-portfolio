@@ -1,12 +1,9 @@
 /* =========================================================
-   CONTACTO — info + formulario lado a lado
+   CONTACTO — enlaces directos
    ========================================================= */
 
 .contact-layout {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 3rem;
-  align-items: start;
+  max-width: 700px;
 }
 
 .contact-intro p {
@@ -43,74 +40,4 @@
 
 .contact-list a:hover {
   color: var(--copper);
-}
-
-.contact-form-wrap {
-  background: var(--wine-soft);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 2rem;
-}
-
-.form-row {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  margin-bottom: 1.25rem;
-}
-
-.form-row label {
-  font-family: var(--font-display);
-  font-size: var(--step-1);
-  color: var(--bone-dim);
-}
-
-.form-row input,
-.form-row textarea {
-  background: var(--ink);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 0.75rem 1rem;
-  color: var(--bone);
-  font-family: var(--font-body);
-  font-size: var(--step-1);
-  resize: vertical;
-  transition: border-color 0.2s ease;
-}
-
-.form-row input:focus,
-.form-row textarea:focus {
-  outline: none;
-  border-color: var(--copper-dim);
-}
-
-.form-row input::placeholder,
-.form-row textarea::placeholder {
-  color: var(--bone-dim);
-  opacity: 0.5;
-}
-
-.form-error {
-  color: #E27D60;
-  font-size: 0.8rem;
-  min-height: 1em;
-}
-
-.form-status {
-  margin-top: 1rem;
-  font-size: var(--step-1);
-  color: var(--bone-dim);
-}
-
-.contact-form-wrap button[type="submit"] {
-  width: 100%;
-  justify-content: center;
-  margin-top: 0.5rem;
-}
-
-@media (max-width: 860px) {
-  .contact-layout {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
 }
